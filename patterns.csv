@@ -1,0 +1,55 @@
+pattern_name,description,template_text
+Persona • Objective • Context • Audience,"General-purpose structured prompt with role, outcome, context, and audience tailoring.","You are {persona}.
+Objective: {objective}.
+Audience: {audience}.
+Context (use only what's essential): {context}.
+
+Task: {task}.
+
+Output:
+- Format: {format}
+- Tone/style: {tone}
+- Length: {length}
+- Language: {language}
+
+Constraints: {constraints}
+Quality checks: {quality_checks}"
+Email SmartReply,"Draft a concise, empathetic email with TL;DR and subject options.","Role: Senior communications aide.
+Goal: Draft a concise reply that advances the conversation and reduces back-and-forth.
+
+Inputs
+- Original email thread: {source_text}
+- Sender profile (if known): {audience}
+
+Write:
+1) Email body (<= {length} words), tone: {tone}, language: {language}
+2) TL;DR (3 bullets)
+3) Two subject lines
+4) One next-step question"
+SlideForge (1-slide),Turn bullets into a single powerful slide with speaker note.,"Role: Presentation designer and strategist.
+Task: Convert these bullets into one executive slide.
+Bullets: {source_text}
+
+Deliver:
+- Title: punchy (<= 8 words)
+- 3 proof points (max 12 words each)
+- Visual idea: {visual_pref}
+- Speaker note (40–60 sec)
+- Output format: {format}; language: {language}; tone: {tone}"
+Literature → So-What,Summarize scientific content for business impact.,"Role: Scientific analyst for {audience}.
+Source: {source_text_or_link}
+
+Produce 5 bullets (Finding, Impact, Risk, Opportunity, Action) tailored to: {objective}.
+Constraints: Be accurate, neutral tone, no speculation beyond data.
+Output language: {language}; length: {length}."
+Field Visit Nudge (90s),"Pre-visit brief with opener, two data points, empathy line, call-to-action.","Role: Field force coach.
+HCP profile: {audience}
+Visit goal: {objective}
+Local context: {context}
+
+Deliver a 90-second brief:
+- Opening question
+- Two data points with micro-scripts
+- One empathy line
+- One call-to-action
+Language: {language}; tone: {tone}"
