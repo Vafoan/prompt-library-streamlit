@@ -1,0 +1,31 @@
+name: keepalive
+
+on:
+  schedule:
+    - cron: "*/35 * * * *"   # every 35 minutes (UTC)
+  workflow_dispatch: {}       # allows manual run from Actions tab
+
+permissions: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # Optional: only run during Athens business hours
+      # - name: Only ping 07:00–22:00 Athens
+      #   run: |
+      #     HOUR=$(TZ=Europe/Athens date +%H)
+      #     if [ $HOUR -lt 7 ] || [ $HOUR -ge 22 ]; then
+      #       echo "Outside hours — skipping"; exit 0
+      #     fi
+
+      - name: Warm up Streamlit app (HEAD request)
+        env:
+          APP_URL: ${{ secrets.APP_URL }}
+        run: |
+          echo "Pinging $APP_URL"
+          curl -I -sS -L --max-time 15 "$APP_URL/?healthcheck=$(date +%s)" || true
+
+      - name: Log Athens time
+        run: TZ=Europe/Athens date
