@@ -32,6 +32,10 @@ prompts_df = load_csv(prompts_csv, pd.DataFrame(columns=[
     "variables_json","version","rating","notes"
 ]))
 
+st.sidebar.title("Navigation")
+st.sidebar.page_link("app.py", label="📚 Prompt Library")
+st.sidebar.page_link("pages/1_Email_Campaign_Builder.py", label="🫁 AsthmaEmail Pro")
+st.sidebar.markdown("---")
 st.sidebar.title("Prompt Library")
 mode = st.sidebar.radio("Mode", ["Browse Library", "Prompt Builder", "Import/Export", "About"])
 st.sidebar.markdown("---")
