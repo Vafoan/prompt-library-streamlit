@@ -1,0 +1,20 @@
+{
+  "biologics_drugs": [
+    "dupilumab", "Dupixent", "mepolizumab", "Nucala", "benralizumab", "Fasenra",
+    "tezepelumab", "Tezspire", "omalizumab", "Xolair",
+    "IL-5", "IL-4", "IL-13", "TSLP", "IgE", "biologic", "mAb"
+  ],
+  "disease_clinical": [
+    "severe asthma", "eosinophilic asthma", "T2 asthma", "asthma exacerbation",
+    "FeNO", "eosinophil count", "spirometry", "FEV1", "step-up therapy"
+  ],
+  "policy_payer": [
+    "prior authorization", "step therapy", "formulary", "Part B vs Part D",
+    "biosimilar", "interchangeable biologic", "CMS", "IRA drug pricing",
+    "specialty pharmacy", "copay accumulator"
+  ],
+  "regulatory": [
+    "FDA biologics", "EMA biologics", "new indication", "BLA", "351(k)",
+    "biosimilar approval", "REMS", "label update", "post-market"
+  ]
+}

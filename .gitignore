@@ -1,0 +1,18 @@
+# Secrets — never commit credentials
+.env
+
+# Runtime data (cache, bookmarks)
+data/cache/
+data/bookmarks.json
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# Exports
+*.pdf
+briefing*.csv
+asthma_intel_*.csv

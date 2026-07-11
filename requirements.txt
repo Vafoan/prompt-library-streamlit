@@ -1,3 +1,12 @@
+# Shared
 streamlit>=1.33
 pandas>=2.0
 PyGithub>=2.3
+
+# Asthma Biologics Intelligence app
+requests>=2.31
+fpdf2>=2.7        # PDF export (optional at runtime, required for --export *.pdf)
+tzdata>=2024.1    # timezone database (needed on slim containers/Windows)
+
+# Optional extras (uncomment if wanted)
+# plyer>=2.1      # cross-platform desktop notifications for --alert
